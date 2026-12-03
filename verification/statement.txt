@@ -1,0 +1,15 @@
+@Whitehead.whitehead : ∀ {X Y : TopCat} (cX : X.CWComplex) (cY : Y.CWComplex) (f : C(↑X, ↑Y)),
+  Whitehead.IsWeakHomotopyEquivalence f → Whitehead.IsHomotopyEquivalence f
+@Whitehead.whiteheadEquiv : {X Y : TopCat} →
+  X.CWComplex →
+    Y.CWComplex → (f : C(↑X, ↑Y)) → Whitehead.IsWeakHomotopyEquivalence f → ContinuousMap.HomotopyEquiv ↑X ↑Y
+def Whitehead.IsWeakHomotopyEquivalence.{u, v} : {X : Type u} →
+  {Y : Type v} → [inst : TopologicalSpace X] → [inst_1 : TopologicalSpace Y] → C(X, Y) → Prop :=
+fun {X} {Y} [TopologicalSpace X] [TopologicalSpace Y] f =>
+  Function.Bijective (Whitehead.componentMap f) ∧
+    ∀ (x : X) (n : ℕ), Function.Bijective (Whitehead.HomotopyGroup.map f ⋯)
+def Whitehead.IsHomotopyEquivalence.{u, v} : {X : Type u} →
+  {Y : Type v} → [inst : TopologicalSpace X] → [inst_1 : TopologicalSpace Y] → C(X, Y) → Prop :=
+fun {X} {Y} [TopologicalSpace X] [TopologicalSpace Y] f =>
+  ∃ g, (g.comp f).Homotopic (ContinuousMap.id X) ∧ (f.comp g).Homotopic (ContinuousMap.id Y)
+'Whitehead.whitehead' depends on axioms: [propext, Classical.choice, Quot.sound]

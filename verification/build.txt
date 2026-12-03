@@ -1,0 +1,33 @@
+⚠ [3477/3593] Replayed Whitehead.BoxBoundary
+warning: Whitehead/BoxBoundary.lean:50:0: automatically included section variable(s) unused in theorem `Whitehead.CellCylinder.box_norm_eq_one_iff`:
+  [NormedSpace ℝ V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Whitehead/BoxBoundary.lean:68:42: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Whitehead/BoxBoundary.lean:71:42: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Whitehead/BoxBoundary.lean:68:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Whitehead/BoxBoundary.lean:71:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Whitehead/BoxBoundary.lean:112:0: automatically included section variable(s) unused in theorem `Whitehead.CellCylinder.boxValue_side`:
+  [NormedSpace ℝ V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [5914/5936] Replayed Whitehead.RadialTransport
+warning: Whitehead/RadialTransport.lean:15:0: automatically included section variable(s) unused in theorem `Whitehead.CellCylinder.sphere_ne_zero`:
+  [NormedSpace ℝ V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℝ V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Build completed successfully (5936 jobs).

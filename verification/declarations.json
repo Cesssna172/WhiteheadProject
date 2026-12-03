@@ -1,0 +1,1592 @@
+[
+  {
+    "name": "Whitehead.CellCylinder.BoxBoundary",
+    "kind": "abbrev",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 13
+  },
+  {
+    "name": "Whitehead.CellCylinder.affine_interval_abs_le",
+    "kind": "theorem",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 16
+  },
+  {
+    "name": "Whitehead.CellCylinder.boxBallHomeomorph",
+    "kind": "def",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 20
+  },
+  {
+    "name": "Whitehead.CellCylinder.box_norm_eq_one_iff",
+    "kind": "theorem",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 50
+  },
+  {
+    "name": "Whitehead.CellCylinder.boxBoundaryHomeomorph",
+    "kind": "def",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 75
+  },
+  {
+    "name": "Whitehead.CellCylinder.boxValue",
+    "kind": "def",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 90
+  },
+  {
+    "name": "Whitehead.CellCylinder.boxValue_zero",
+    "kind": "theorem",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 98
+  },
+  {
+    "name": "Whitehead.CellCylinder.boxValue_one",
+    "kind": "theorem",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 105
+  },
+  {
+    "name": "Whitehead.CellCylinder.boxValue_side",
+    "kind": "theorem",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 112
+  },
+  {
+    "name": "Whitehead.CellCylinder.continuous_boxValue",
+    "kind": "theorem",
+    "file": "Whitehead/BoxBoundary.lean",
+    "line": 126
+  },
+  {
+    "name": "Whitehead.exists_box_disk_pair",
+    "kind": "theorem",
+    "file": "Whitehead/BoxDiskLifting.lean",
+    "line": 15
+  },
+  {
+    "name": "Whitehead.MappingPath.exists_box_lift",
+    "kind": "theorem",
+    "file": "Whitehead/BoxDiskLifting.lean",
+    "line": 48
+  },
+  {
+    "name": "Whitehead.CellCylinder.exists_box_homotopy_extension",
+    "kind": "theorem",
+    "file": "Whitehead/BoxExtension.lean",
+    "line": 13
+  },
+  {
+    "name": "Whitehead.CellCylinder.Ball",
+    "kind": "abbrev",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 15
+  },
+  {
+    "name": "Whitehead.CellCylinder.Horn",
+    "kind": "abbrev",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 16
+  },
+  {
+    "name": "Whitehead.CellCylinder.denominator",
+    "kind": "def",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 19
+  },
+  {
+    "name": "Whitehead.CellCylinder.denominator_pos",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 23
+  },
+  {
+    "name": "Whitehead.CellCylinder.denominator_le_one",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 30
+  },
+  {
+    "name": "Whitehead.CellCylinder.continuous_denominator",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 37
+  },
+  {
+    "name": "Whitehead.CellCylinder.time",
+    "kind": "def",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 42
+  },
+  {
+    "name": "Whitehead.CellCylinder.point",
+    "kind": "def",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 55
+  },
+  {
+    "name": "Whitehead.CellCylinder.continuous_time",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 66
+  },
+  {
+    "name": "Whitehead.CellCylinder.continuous_point",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 73
+  },
+  {
+    "name": "Whitehead.CellCylinder.retract",
+    "kind": "def",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 78
+  },
+  {
+    "name": "Whitehead.CellCylinder.denominator_bottom",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 82
+  },
+  {
+    "name": "Whitehead.CellCylinder.denominator_side",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 87
+  },
+  {
+    "name": "Whitehead.CellCylinder.retract_bottom",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 94
+  },
+  {
+    "name": "Whitehead.CellCylinder.retract_side",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 105
+  },
+  {
+    "name": "Whitehead.CellCylinder.retract_range",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 117
+  },
+  {
+    "name": "Whitehead.CellCylinder.toHorn",
+    "kind": "def",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 138
+  },
+  {
+    "name": "Whitehead.CellCylinder.toHorn_fixed",
+    "kind": "theorem",
+    "file": "Whitehead/CellCylinder.lean",
+    "line": 141
+  },
+  {
+    "name": "Whitehead.CellCylinder.Sphere",
+    "kind": "abbrev",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 14
+  },
+  {
+    "name": "Whitehead.CellCylinder.boundaryInclusion",
+    "kind": "def",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 16
+  },
+  {
+    "name": "Whitehead.CellCylinder.continuous_boundaryInclusion",
+    "kind": "theorem",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 19
+  },
+  {
+    "name": "Whitehead.CellCylinder.hornValue",
+    "kind": "def",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 23
+  },
+  {
+    "name": "Whitehead.CellCylinder.hornValue_bottom",
+    "kind": "theorem",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 28
+  },
+  {
+    "name": "Whitehead.CellCylinder.hornValue_side",
+    "kind": "theorem",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 33
+  },
+  {
+    "name": "Whitehead.CellCylinder.continuous_hornValue",
+    "kind": "theorem",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 43
+  },
+  {
+    "name": "Whitehead.CellCylinder.extendHomotopy",
+    "kind": "def",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 65
+  },
+  {
+    "name": "Whitehead.CellCylinder.extendHomotopy_initial",
+    "kind": "theorem",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 69
+  },
+  {
+    "name": "Whitehead.CellCylinder.extendHomotopy_boundary",
+    "kind": "theorem",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 79
+  },
+  {
+    "name": "Whitehead.CellCylinder.exists_homotopy_extension",
+    "kind": "theorem",
+    "file": "Whitehead/CellExtension.lean",
+    "line": 89
+  },
+  {
+    "name": "Whitehead.HasDiskLifting",
+    "kind": "def",
+    "file": "Whitehead/CellularLifting.lean",
+    "line": 21
+  },
+  {
+    "name": "Whitehead.hasLiftingProperty_relativeCW",
+    "kind": "theorem",
+    "file": "Whitehead/CellularLifting.lean",
+    "line": 25
+  },
+  {
+    "name": "Whitehead.hasLiftingProperty_CW",
+    "kind": "theorem",
+    "file": "Whitehead/CellularLifting.lean",
+    "line": 40
+  },
+  {
+    "name": "Whitehead.exists_lift_CW",
+    "kind": "theorem",
+    "file": "Whitehead/CellularLifting.lean",
+    "line": 46
+  },
+  {
+    "name": "Whitehead.MappingPath.hasDiskLifting",
+    "kind": "theorem",
+    "file": "Whitehead/CellularSurjectivity.lean",
+    "line": 16
+  },
+  {
+    "name": "Whitehead.exists_map_lift_up_to_homotopy",
+    "kind": "theorem",
+    "file": "Whitehead/CellularSurjectivity.lean",
+    "line": 32
+  },
+  {
+    "name": "Whitehead.postcomp_surjective_of_CW",
+    "kind": "theorem",
+    "file": "Whitehead/CellularSurjectivity.lean",
+    "line": 46
+  },
+  {
+    "name": "Whitehead.exists_right_homotopy_inverse",
+    "kind": "theorem",
+    "file": "Whitehead/CellularSurjectivity.lean",
+    "line": 56
+  },
+  {
+    "name": "Whitehead.CellCylinder.coneMap",
+    "kind": "def",
+    "file": "Whitehead/ConeExtension.lean",
+    "line": 14
+  },
+  {
+    "name": "Whitehead.CellCylinder.coneMap_norm",
+    "kind": "theorem",
+    "file": "Whitehead/ConeExtension.lean",
+    "line": 20
+  },
+  {
+    "name": "Whitehead.CellCylinder.coneMap_one",
+    "kind": "theorem",
+    "file": "Whitehead/ConeExtension.lean",
+    "line": 25
+  },
+  {
+    "name": "Whitehead.CellCylinder.coneMap_surjective",
+    "kind": "theorem",
+    "file": "Whitehead/ConeExtension.lean",
+    "line": 29
+  },
+  {
+    "name": "Whitehead.CellCylinder.isQuotientMap_cone",
+    "kind": "theorem",
+    "file": "Whitehead/ConeExtension.lean",
+    "line": 44
+  },
+  {
+    "name": "Whitehead.CellCylinder.cone_factors",
+    "kind": "theorem",
+    "file": "Whitehead/ConeExtension.lean",
+    "line": 48
+  },
+  {
+    "name": "Whitehead.CellCylinder.exists_extension_of_nullhomotopic",
+    "kind": "theorem",
+    "file": "Whitehead/ConeExtension.lean",
+    "line": 72
+  },
+  {
+    "name": "Whitehead.exists_disk_extension_of_nullhomotopic",
+    "kind": "theorem",
+    "file": "Whitehead/ConeExtension.lean",
+    "line": 94
+  },
+  {
+    "name": "Whitehead.CubeGeometry.ballHomeomorph",
+    "kind": "def",
+    "file": "Whitehead/CubeExtension.lean",
+    "line": 18
+  },
+  {
+    "name": "Whitehead.CubeGeometry.norm_eq_one_iff",
+    "kind": "theorem",
+    "file": "Whitehead/CubeExtension.lean",
+    "line": 42
+  },
+  {
+    "name": "Whitehead.CubeGeometry.boundaryHomeomorph",
+    "kind": "def",
+    "file": "Whitehead/CubeExtension.lean",
+    "line": 65
+  },
+  {
+    "name": "Whitehead.CubeGeometry.symm_boundary",
+    "kind": "theorem",
+    "file": "Whitehead/CubeExtension.lean",
+    "line": 80
+  },
+  {
+    "name": "Whitehead.CubeGeometry.exists_homotopy_extension",
+    "kind": "theorem",
+    "file": "Whitehead/CubeExtension.lean",
+    "line": 84
+  },
+  {
+    "name": "Whitehead.CubeLoop.exists_homotopy_along_basepoint",
+    "kind": "theorem",
+    "file": "Whitehead/CubeExtension.lean",
+    "line": 111
+  },
+  {
+    "name": "Whitehead.CubeSphere.openInterval",
+    "kind": "abbrev",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 16
+  },
+  {
+    "name": "Whitehead.CubeSphere.intervalBall",
+    "kind": "def",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 18
+  },
+  {
+    "name": "Whitehead.CubeSphere.intervalReal",
+    "kind": "def",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 36
+  },
+  {
+    "name": "Whitehead.CubeSphere.interior",
+    "kind": "def",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 38
+  },
+  {
+    "name": "Whitehead.CubeSphere.isOpen_interior",
+    "kind": "theorem",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 41
+  },
+  {
+    "name": "Whitehead.CubeSphere.interiorPi",
+    "kind": "def",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 55
+  },
+  {
+    "name": "Whitehead.CubeSphere.interiorReal",
+    "kind": "def",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 68
+  },
+  {
+    "name": "Whitehead.CubeSphere.not_interior_iff_boundary",
+    "kind": "theorem",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 71
+  },
+  {
+    "name": "Whitehead.CubeSphere.complement_nonempty",
+    "kind": "theorem",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 83
+  },
+  {
+    "name": "Whitehead.CubeSphere.compactificationSphere",
+    "kind": "def",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 88
+  },
+  {
+    "name": "Whitehead.CubeSphere.basePoint",
+    "kind": "def",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 93
+  },
+  {
+    "name": "Whitehead.CubeSphere.quotient",
+    "kind": "def",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 96
+  },
+  {
+    "name": "Whitehead.CubeSphere.quotient_boundary",
+    "kind": "theorem",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 102
+  },
+  {
+    "name": "Whitehead.CubeSphere.isQuotientMap_quotient",
+    "kind": "theorem",
+    "file": "Whitehead/CubeSphere.lean",
+    "line": 108
+  },
+  {
+    "name": "Whitehead.diskHomeomorph",
+    "kind": "def",
+    "file": "Whitehead/DiskExtension.lean",
+    "line": 15
+  },
+  {
+    "name": "Whitehead.boundaryHomeomorph",
+    "kind": "def",
+    "file": "Whitehead/DiskExtension.lean",
+    "line": 22
+  },
+  {
+    "name": "Whitehead.diskHomeomorph_boundary",
+    "kind": "theorem",
+    "file": "Whitehead/DiskExtension.lean",
+    "line": 29
+  },
+  {
+    "name": "Whitehead.diskHomeomorph_symm_boundary",
+    "kind": "theorem",
+    "file": "Whitehead/DiskExtension.lean",
+    "line": 35
+  },
+  {
+    "name": "Whitehead.exists_disk_homotopy_extension",
+    "kind": "theorem",
+    "file": "Whitehead/DiskExtension.lean",
+    "line": 43
+  },
+  {
+    "name": "Whitehead.diskCenter",
+    "kind": "def",
+    "file": "Whitehead/DiskLifting.lean",
+    "line": 15
+  },
+  {
+    "name": "Whitehead.diskScale",
+    "kind": "def",
+    "file": "Whitehead/DiskLifting.lean",
+    "line": 18
+  },
+  {
+    "name": "Whitehead.diskScale_zero",
+    "kind": "theorem",
+    "file": "Whitehead/DiskLifting.lean",
+    "line": 27
+  },
+  {
+    "name": "Whitehead.diskScale_one",
+    "kind": "theorem",
+    "file": "Whitehead/DiskLifting.lean",
+    "line": 33
+  },
+  {
+    "name": "Whitehead.MappingPath.exists_disk_lift",
+    "kind": "theorem",
+    "file": "Whitehead/DiskLifting.lean",
+    "line": 43
+  },
+  {
+    "name": "Whitehead.MappingFiber.exists_disk_extension_add_two",
+    "kind": "theorem",
+    "file": "Whitehead/FiberExtension.lean",
+    "line": 17
+  },
+  {
+    "name": "Whitehead.MappingFiber.diskBoundaryOne_finite",
+    "kind": "theorem",
+    "file": "Whitehead/FiberExtension.lean",
+    "line": 33
+  },
+  {
+    "name": "Whitehead.MappingFiber.nullhomotopic_of_discrete",
+    "kind": "theorem",
+    "file": "Whitehead/FiberExtension.lean",
+    "line": 42
+  },
+  {
+    "name": "Whitehead.MappingFiber.exists_disk_extension",
+    "kind": "theorem",
+    "file": "Whitehead/FiberExtension.lean",
+    "line": 54
+  },
+  {
+    "name": "Whitehead.MappingFiber.basePoint",
+    "kind": "def",
+    "file": "Whitehead/FiberLoops.lean",
+    "line": 17
+  },
+  {
+    "name": "Whitehead.MappingFiber.loopToFiber",
+    "kind": "def",
+    "file": "Whitehead/FiberLoops.lean",
+    "line": 19
+  },
+  {
+    "name": "Whitehead.MappingFiber.fiberToLoop",
+    "kind": "def",
+    "file": "Whitehead/FiberLoops.lean",
+    "line": 38
+  },
+  {
+    "name": "Whitehead.MappingFiber.fiberToLoop_loopToFiber",
+    "kind": "theorem",
+    "file": "Whitehead/FiberLoops.lean",
+    "line": 75
+  },
+  {
+    "name": "Whitehead.MappingFiber.fiberToLoop_basePoint",
+    "kind": "theorem",
+    "file": "Whitehead/FiberLoops.lean",
+    "line": 87
+  },
+  {
+    "name": "Whitehead.MappingFiber.nullhomotopic_loop",
+    "kind": "theorem",
+    "file": "Whitehead/FiberLoops.lean",
+    "line": 101
+  },
+  {
+    "name": "Whitehead.MappingFiber.homotopyGroup_eq_one",
+    "kind": "theorem",
+    "file": "Whitehead/FiberLoops.lean",
+    "line": 114
+  },
+  {
+    "name": "Whitehead.MappingFiber.subsingleton_homotopyGroup",
+    "kind": "theorem",
+    "file": "Whitehead/FiberLoops.lean",
+    "line": 121
+  },
+  {
+    "name": "Whitehead.homotopySetoid",
+    "kind": "def",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 20
+  },
+  {
+    "name": "Whitehead.HomotopyClass",
+    "kind": "def",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 26
+  },
+  {
+    "name": "Whitehead.HomotopyClass.mk",
+    "kind": "def",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 31
+  },
+  {
+    "name": "Whitehead.HomotopyClass.mk_eq_mk",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 33
+  },
+  {
+    "name": "Whitehead.HomotopyClass.postcomp",
+    "kind": "def",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 36
+  },
+  {
+    "name": "Whitehead.HomotopyClass.postcomp_mk",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 39
+  },
+  {
+    "name": "Whitehead.HomotopyClass.precomp",
+    "kind": "def",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 42
+  },
+  {
+    "name": "Whitehead.HomotopyClass.precomp_mk",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 45
+  },
+  {
+    "name": "Whitehead.IsHomotopyEquivalence",
+    "kind": "def",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 51
+  },
+  {
+    "name": "Whitehead.isHomotopyEquivalence_of_postcomp",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 57
+  },
+  {
+    "name": "Whitehead.homotopyEquivOfIsHomotopyEquivalence",
+    "kind": "def",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 76
+  },
+  {
+    "name": "Whitehead.homotopyEquivOfIsHomotopyEquivalence_toFun",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyClasses.lean",
+    "line": 83
+  },
+  {
+    "name": "Whitehead.CubeLoop.map",
+    "kind": "def",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 19
+  },
+  {
+    "name": "Whitehead.CubeLoop.map_apply",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 22
+  },
+  {
+    "name": "Whitehead.CubeLoop.map_homotopic",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 25
+  },
+  {
+    "name": "Whitehead.CubeLoop.map_id",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 31
+  },
+  {
+    "name": "Whitehead.CubeLoop.map_comp",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 36
+  },
+  {
+    "name": "Whitehead.CubeLoop.map_const",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 44
+  },
+  {
+    "name": "Whitehead.CubeLoop.map_transAt",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 50
+  },
+  {
+    "name": "Whitehead.CubeLoop.map_homotopicRel",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 60
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.map",
+    "kind": "def",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 80
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.map_mk",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 84
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.map_id",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 87
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.map_comp",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 92
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.map_eq_of_homotopyRel",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 99
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.mapHom",
+    "kind": "def",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 107
+  },
+  {
+    "name": "Whitehead.componentMap",
+    "kind": "def",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 123
+  },
+  {
+    "name": "Whitehead.componentMap_mk",
+    "kind": "theorem",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 126
+  },
+  {
+    "name": "Whitehead.IsWeakHomotopyEquivalence",
+    "kind": "def",
+    "file": "Whitehead/HomotopyGroups.lean",
+    "line": 131
+  },
+  {
+    "name": "Whitehead.CubeLoop.pathOfHomotopy",
+    "kind": "def",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 18
+  },
+  {
+    "name": "Whitehead.CubeLoop.homotopyOfPath",
+    "kind": "def",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 26
+  },
+  {
+    "name": "Whitehead.CubeLoop.homotopic_iff_joined",
+    "kind": "theorem",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 34
+  },
+  {
+    "name": "Whitehead.CubeLoop.continuous_map",
+    "kind": "theorem",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 37
+  },
+  {
+    "name": "Whitehead.CubeLoop.mapContinuous",
+    "kind": "def",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 41
+  },
+  {
+    "name": "Whitehead.componentCongr",
+    "kind": "def",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 46
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.componentEquiv",
+    "kind": "def",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 58
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.componentEquiv_map",
+    "kind": "theorem",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 61
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.indexEquiv",
+    "kind": "def",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 70
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.indexEquiv_mk",
+    "kind": "theorem",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 74
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.indexEquiv_map",
+    "kind": "theorem",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 77
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.iterateEquiv",
+    "kind": "def",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 85
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.iterateEquiv_mk",
+    "kind": "theorem",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 91
+  },
+  {
+    "name": "Whitehead.HomotopyGroup.iterateEquiv_map",
+    "kind": "theorem",
+    "file": "Whitehead/LoopComponents.lean",
+    "line": 95
+  },
+  {
+    "name": "Whitehead.MappingFiber",
+    "kind": "abbrev",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 15
+  },
+  {
+    "name": "Whitehead.MappingFiber.ofPath",
+    "kind": "def",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 21
+  },
+  {
+    "name": "Whitehead.MappingFiber.toPath",
+    "kind": "def",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 24
+  },
+  {
+    "name": "Whitehead.MappingFiber.ofPath_toPath",
+    "kind": "theorem",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 27
+  },
+  {
+    "name": "Whitehead.MappingFiber.verticalPath",
+    "kind": "def",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 30
+  },
+  {
+    "name": "Whitehead.MappingFiber.suffix",
+    "kind": "def",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 40
+  },
+  {
+    "name": "Whitehead.MappingFiber.continuous_suffix",
+    "kind": "theorem",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 46
+  },
+  {
+    "name": "Whitehead.MappingFiber.horizontalPath",
+    "kind": "def",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 52
+  },
+  {
+    "name": "Whitehead.MappingFiber.joined_of_endpoint_path_lifting",
+    "kind": "theorem",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 95
+  },
+  {
+    "name": "Whitehead.MappingFiber.nonempty_of_component_surjective",
+    "kind": "theorem",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 119
+  },
+  {
+    "name": "Whitehead.MappingFiber.pathConnectedSpace_of_weak",
+    "kind": "theorem",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 127
+  },
+  {
+    "name": "Whitehead.MappingPath.project_surjective",
+    "kind": "theorem",
+    "file": "Whitehead/MappingFiber.lean",
+    "line": 135
+  },
+  {
+    "name": "Whitehead.Interval.scale",
+    "kind": "def",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 19
+  },
+  {
+    "name": "Whitehead.Interval.continuous_scale",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 22
+  },
+  {
+    "name": "Whitehead.Interval.scale_zero",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 28
+  },
+  {
+    "name": "Whitehead.Interval.scale_one",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 32
+  },
+  {
+    "name": "Whitehead.Interval.scale_zero_right",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 36
+  },
+  {
+    "name": "Whitehead.MappingPath",
+    "kind": "abbrev",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 45
+  },
+  {
+    "name": "Whitehead.MappingPath.inclusion",
+    "kind": "def",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 52
+  },
+  {
+    "name": "Whitehead.MappingPath.retract",
+    "kind": "def",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 59
+  },
+  {
+    "name": "Whitehead.MappingPath.project",
+    "kind": "def",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 62
+  },
+  {
+    "name": "Whitehead.MappingPath.retract_include",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 65
+  },
+  {
+    "name": "Whitehead.MappingPath.project_include",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 69
+  },
+  {
+    "name": "Whitehead.MappingPath.truncate",
+    "kind": "def",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 73
+  },
+  {
+    "name": "Whitehead.MappingPath.continuous_truncate",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 81
+  },
+  {
+    "name": "Whitehead.MappingPath.truncate_zero",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 89
+  },
+  {
+    "name": "Whitehead.MappingPath.truncate_one",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 100
+  },
+  {
+    "name": "Whitehead.MappingPath.truncate_include",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 109
+  },
+  {
+    "name": "Whitehead.MappingPath.deformation",
+    "kind": "def",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 118
+  },
+  {
+    "name": "Whitehead.MappingPath.domainEquiv",
+    "kind": "def",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 125
+  },
+  {
+    "name": "Whitehead.MappingPath.projectionHomotopy",
+    "kind": "def",
+    "file": "Whitehead/MappingPath.lean",
+    "line": 132
+  },
+  {
+    "name": "Whitehead.Interval.clamp",
+    "kind": "def",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 20
+  },
+  {
+    "name": "Whitehead.Interval.clamp_coe",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 22
+  },
+  {
+    "name": "Whitehead.Interval.clamp_zero",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 25
+  },
+  {
+    "name": "Whitehead.Interval.clamp_one",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 26
+  },
+  {
+    "name": "Whitehead.Interval.continuous_clamp",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 28
+  },
+  {
+    "name": "Whitehead.MappingPath.continuationValue",
+    "kind": "def",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 41
+  },
+  {
+    "name": "Whitehead.MappingPath.continuous_continuationValue",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 47
+  },
+  {
+    "name": "Whitehead.MappingPath.continuationValue_initial",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 56
+  },
+  {
+    "name": "Whitehead.MappingPath.continuationValue_start",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 62
+  },
+  {
+    "name": "Whitehead.MappingPath.continuationValue_end",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 67
+  },
+  {
+    "name": "Whitehead.MappingPath.liftHomotopy",
+    "kind": "def",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 85
+  },
+  {
+    "name": "Whitehead.MappingPath.liftHomotopy_initial",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 98
+  },
+  {
+    "name": "Whitehead.MappingPath.liftHomotopy_projects",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 107
+  },
+  {
+    "name": "Whitehead.MappingPath.exists_homotopy_lift",
+    "kind": "theorem",
+    "file": "Whitehead/MappingPathLifting.lean",
+    "line": 112
+  },
+  {
+    "name": "Whitehead.OpenCollapse.collapse",
+    "kind": "def",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 17
+  },
+  {
+    "name": "Whitehead.OpenCollapse.collapse_mem",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 22
+  },
+  {
+    "name": "Whitehead.OpenCollapse.collapse_notMem",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 27
+  },
+  {
+    "name": "Whitehead.OpenCollapse.preimage_of_not_infty",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 32
+  },
+  {
+    "name": "Whitehead.OpenCollapse.preimage_of_infty",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 49
+  },
+  {
+    "name": "Whitehead.OpenCollapse.continuous_collapse",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 55
+  },
+  {
+    "name": "Whitehead.OpenCollapse.collapse_surjective",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 67
+  },
+  {
+    "name": "Whitehead.OpenCollapse.isQuotientMap_collapse",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 76
+  },
+  {
+    "name": "Whitehead.OpenCollapse.descendValue",
+    "kind": "def",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 82
+  },
+  {
+    "name": "Whitehead.OpenCollapse.descendValue_infty",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 86
+  },
+  {
+    "name": "Whitehead.OpenCollapse.descendValue_coe",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 90
+  },
+  {
+    "name": "Whitehead.OpenCollapse.descendValue_collapse",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 94
+  },
+  {
+    "name": "Whitehead.OpenCollapse.descend",
+    "kind": "def",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 103
+  },
+  {
+    "name": "Whitehead.OpenCollapse.descend_collapse",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 110
+  },
+  {
+    "name": "Whitehead.OpenCollapse.descendFamily",
+    "kind": "def",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 117
+  },
+  {
+    "name": "Whitehead.OpenCollapse.descendFamily_collapse",
+    "kind": "theorem",
+    "file": "Whitehead/OpenCollapse.lean",
+    "line": 127
+  },
+  {
+    "name": "Whitehead.PathClass.loopEquiv",
+    "kind": "def",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 18
+  },
+  {
+    "name": "Whitehead.PathClass.loopEquiv_map",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 23
+  },
+  {
+    "name": "Whitehead.PathClass.map_refl",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 30
+  },
+  {
+    "name": "Whitehead.PathClass.map_trans",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 32
+  },
+  {
+    "name": "Whitehead.PathClass.map_symm",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 40
+  },
+  {
+    "name": "Whitehead.PathClass.loopMap_bijective",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 45
+  },
+  {
+    "name": "Whitehead.PathClass.joined_of_image_joined",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 61
+  },
+  {
+    "name": "Whitehead.PathClass.map_surjective_of",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 69
+  },
+  {
+    "name": "Whitehead.PathClass.map_surjective",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 87
+  },
+  {
+    "name": "Whitehead.PathClass.map_injective",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 92
+  },
+  {
+    "name": "Whitehead.PathClass.map_bijective",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 104
+  },
+  {
+    "name": "Whitehead.PathClass.exists_path_lift_of",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 109
+  },
+  {
+    "name": "Whitehead.PathClass.exists_path_lift",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 118
+  },
+  {
+    "name": "Whitehead.PathClass.homotopic_of_image_homotopic",
+    "kind": "theorem",
+    "file": "Whitehead/PathClasses.lean",
+    "line": 125
+  },
+  {
+    "name": "Whitehead.CellCylinder.sphere_ne_zero",
+    "kind": "theorem",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 15
+  },
+  {
+    "name": "Whitehead.CellCylinder.sphere_image_norm_ne_zero",
+    "kind": "theorem",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 21
+  },
+  {
+    "name": "Whitehead.CellCylinder.sphereMap",
+    "kind": "def",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 24
+  },
+  {
+    "name": "Whitehead.CellCylinder.sphereMap_inverse",
+    "kind": "theorem",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 33
+  },
+  {
+    "name": "Whitehead.CellCylinder.sphereHomeomorph",
+    "kind": "def",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 41
+  },
+  {
+    "name": "Whitehead.CellCylinder.coneTransport",
+    "kind": "def",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 51
+  },
+  {
+    "name": "Whitehead.CellCylinder.coneTransport_cone",
+    "kind": "theorem",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 60
+  },
+  {
+    "name": "Whitehead.CellCylinder.coneTransport_boundary",
+    "kind": "theorem",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 69
+  },
+  {
+    "name": "Whitehead.CellCylinder.coneTransport_inverse",
+    "kind": "theorem",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 75
+  },
+  {
+    "name": "Whitehead.CellCylinder.ballHomeomorphOfSphere",
+    "kind": "def",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 80
+  },
+  {
+    "name": "Whitehead.CellCylinder.ballHomeomorphOfSphere_boundary",
+    "kind": "theorem",
+    "file": "Whitehead/RadialTransport.lean",
+    "line": 89
+  },
+  {
+    "name": "Whitehead.MappingPath.exists_relative_ball_homotopy_lift",
+    "kind": "theorem",
+    "file": "Whitehead/RelativeBallLifting.lean",
+    "line": 18
+  },
+  {
+    "name": "Whitehead.MappingPath.exists_relative_disk_homotopy_lift",
+    "kind": "theorem",
+    "file": "Whitehead/RelativeDiskLifting.lean",
+    "line": 15
+  },
+  {
+    "name": "Whitehead.CubeSphere.Sphere",
+    "kind": "abbrev",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 16
+  },
+  {
+    "name": "Whitehead.CubeSphere.toSphere",
+    "kind": "def",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 18
+  },
+  {
+    "name": "Whitehead.CubeSphere.toSphere_basePoint",
+    "kind": "theorem",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 25
+  },
+  {
+    "name": "Whitehead.CubeSphere.toSphere_quotient",
+    "kind": "theorem",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 31
+  },
+  {
+    "name": "Whitehead.CubeSphere.toLoop",
+    "kind": "def",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 37
+  },
+  {
+    "name": "Whitehead.CubeSphere.toLoop_toSphere",
+    "kind": "theorem",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 41
+  },
+  {
+    "name": "Whitehead.CubeSphere.toSphere_toLoop",
+    "kind": "theorem",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 47
+  },
+  {
+    "name": "Whitehead.CubeSphere.toSphere_const",
+    "kind": "theorem",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 54
+  },
+  {
+    "name": "Whitehead.CubeSphere.toSphereMovingHomotopy",
+    "kind": "def",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 62
+  },
+  {
+    "name": "Whitehead.CubeSphere.toSphereHomotopy",
+    "kind": "def",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 93
+  },
+  {
+    "name": "Whitehead.CubeSphere.nullhomotopic_of_loop_nullhomotopic",
+    "kind": "theorem",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 128
+  },
+  {
+    "name": "Whitehead.CubeSphere.nullhomotopic_of_joined_and_loops",
+    "kind": "theorem",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 138
+  },
+  {
+    "name": "Whitehead.MappingFiber.nullhomotopic_based_sphere",
+    "kind": "theorem",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 157
+  },
+  {
+    "name": "Whitehead.MappingFiber.nullhomotopic_sphere",
+    "kind": "theorem",
+    "file": "Whitehead/SphereClasses.lean",
+    "line": 165
+  },
+  {
+    "name": "Whitehead.whitehead",
+    "kind": "theorem",
+    "file": "Whitehead/Theorem.lean",
+    "line": 22
+  },
+  {
+    "name": "Whitehead.whiteheadEquiv",
+    "kind": "def",
+    "file": "Whitehead/Theorem.lean",
+    "line": 48
+  },
+  {
+    "name": "Whitehead.whiteheadEquiv_toFun",
+    "kind": "theorem",
+    "file": "Whitehead/Theorem.lean",
+    "line": 52
+  },
+  {
+    "name": "Whitehead.EndpointData",
+    "kind": "abbrev",
+    "file": "Whitehead/VerticalPaths.lean",
+    "line": 15
+  },
+  {
+    "name": "Whitehead.VerticalPath",
+    "kind": "abbrev",
+    "file": "Whitehead/VerticalPaths.lean",
+    "line": 18
+  },
+  {
+    "name": "Whitehead.VerticalPath.endpoints",
+    "kind": "def",
+    "file": "Whitehead/VerticalPaths.lean",
+    "line": 26
+  },
+  {
+    "name": "Whitehead.VerticalPath.exists_ball_endpoint_lift",
+    "kind": "theorem",
+    "file": "Whitehead/VerticalPaths.lean",
+    "line": 30
+  },
+  {
+    "name": "Whitehead.VerticalPath.exists_disk_endpoint_lift",
+    "kind": "theorem",
+    "file": "Whitehead/VerticalPaths.lean",
+    "line": 89
+  },
+  {
+    "name": "Whitehead.VerticalPath.hasDiskLifting",
+    "kind": "theorem",
+    "file": "Whitehead/VerticalPaths.lean",
+    "line": 121
+  },
+  {
+    "name": "Whitehead.homotopic_CW_lifts",
+    "kind": "theorem",
+    "file": "Whitehead/VerticalPaths.lean",
+    "line": 137
+  },
+  {
+    "name": "Whitehead.CubeLoop.componentMap_bijective",
+    "kind": "theorem",
+    "file": "Whitehead/WeakLoopLifting.lean",
+    "line": 17
+  },
+  {
+    "name": "Whitehead.CubeLoop.loopClassIterateEquiv",
+    "kind": "def",
+    "file": "Whitehead/WeakLoopLifting.lean",
+    "line": 38
+  },
+  {
+    "name": "Whitehead.CubeLoop.loopClassIterateEquiv_map",
+    "kind": "theorem",
+    "file": "Whitehead/WeakLoopLifting.lean",
+    "line": 46
+  },
+  {
+    "name": "Whitehead.CubeLoop.loopMap_surjective",
+    "kind": "theorem",
+    "file": "Whitehead/WeakLoopLifting.lean",
+    "line": 53
+  },
+  {
+    "name": "Whitehead.CubeLoop.exists_path_lift_from_const",
+    "kind": "theorem",
+    "file": "Whitehead/WeakLoopLifting.lean",
+    "line": 67
+  },
+  {
+    "name": "Whitehead.diskZeroPoint",
+    "kind": "def",
+    "file": "Whitehead/ZeroLifting.lean",
+    "line": 15
+  },
+  {
+    "name": "Whitehead.diskZero_eq",
+    "kind": "theorem",
+    "file": "Whitehead/ZeroLifting.lean",
+    "line": 17
+  },
+  {
+    "name": "Whitehead.diskBoundaryZero_false",
+    "kind": "theorem",
+    "file": "Whitehead/ZeroLifting.lean",
+    "line": 22
+  },
+  {
+    "name": "Whitehead.hasLiftingProperty_diskZero_of_surjective",
+    "kind": "theorem",
+    "file": "Whitehead/ZeroLifting.lean",
+    "line": 27
+  },
+  {
+    "name": "Whitehead.MappingPath.hasLiftingProperty_diskZero",
+    "kind": "theorem",
+    "file": "Whitehead/ZeroLifting.lean",
+    "line": 42
+  }
+]
